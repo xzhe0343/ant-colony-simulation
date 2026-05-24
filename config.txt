@@ -1,0 +1,30 @@
+# ── Ant Colony Simulation — Default Config ───────────────────────────────
+# Edit these values to change the simulation behaviour.
+# Lines starting with # are comments and are ignored.
+
+# Grid dimensions (in cells)
+grid_width  = 80
+grid_height = 60
+
+# Size of each cell in pixels  (window = grid_width * cell_size)
+cell_size   = 10
+
+# Number of ants spawned at the nest
+ant_count   = 100
+
+# Pheromone evaporation per frame  (0.001 = very slow,  0.02 = fast)
+evaporation_rate = 0.003
+
+# Nest position in cell coordinates (must be within grid bounds)
+nest_x = 40
+nest_y = 30
+
+# Target frame rate
+fps = 60
+
+# Food sources — format:  food = x,y,quantity
+# Quantity is the total food units at that source (depletes as ants collect)
+food = 15,10,300
+food = 65,50,250
+food = 70,12,200
+food = 10,48,180

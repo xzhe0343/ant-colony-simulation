@@ -1,0 +1,19 @@
+# ── Swarm Map 
+# 200 ants, 6 food sources surrounding the nest.
+# Trails form fast — watch all sources get connected simultaneously.
+
+grid_width  = 80
+grid_height = 60
+cell_size   = 10
+ant_count   = 200
+evaporation_rate = 0.002
+nest_x = 40
+nest_y = 30
+fps    = 60
+
+food = 8,5,350
+food = 40,5,350
+food = 68,5,350
+food = 8,50,350
+food = 40,50,350
+food = 68,50,350

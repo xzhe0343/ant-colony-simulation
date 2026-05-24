@@ -1,0 +1,28 @@
+# ── Obstacle Map 
+# Two walls divide the grid into three lanes, each with a central gap.
+# Food sits behind the walls, so ants MUST route through the gaps.
+# Watch trails bend through the openings then branch to the corners.
+# Format: obstacle = x1,y1,x2,y2  (filled rectangle, inclusive)
+
+grid_width  = 80
+grid_height = 60
+cell_size   = 10
+ant_count   = 120
+evaporation_rate = 0.0015
+nest_x = 40
+nest_y = 30
+fps    = 60
+
+# Food behind each wall section — closer to the gaps so trails stay strong
+food = 8,17,300
+food = 70,17,300
+food = 8,41,300
+food = 70,41,300
+
+# Left wall  — gap at rows 23-36 (aligns with nest row 30)
+obstacle = 26,0,27,22
+obstacle = 26,37,27,59
+
+# Right wall — gap at rows 23-36
+obstacle = 52,0,53,22
+obstacle = 52,37,53,59
